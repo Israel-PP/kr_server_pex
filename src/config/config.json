@@ -1,0 +1,10 @@
+{
+  "development": {
+    "username": "kr_user",
+    "password":"1234",
+    "database": "kr_academia",
+    "host": "127.0.0.1",
+    "port": 5433,
+    "dialect": "postgres"
+  }
+}
